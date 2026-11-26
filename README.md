@@ -1,6 +1,6 @@
 # Algorithms and Data Structures
 
-![Java](https://img.shields.io/badge/Java-ED8B00) ![Python](https://img.shields.io/badge/Python-3776AB)
+![Language: Java](https://img.shields.io/badge/language-Java-ED8B00?style=flat) ![Language: Python](https://img.shields.io/badge/language-Python-3776AB?style=flat)
 
 I keep the code I submit while practicing for technical interviews and learning competitive programming. I use Java for current problems and keep my earlier Python submissions alongside them. I plan to use C++ for competitive programming. My separate [course exercises](https://github.com/jg-abreu/daily-learning-log) live in my learning log.
 
