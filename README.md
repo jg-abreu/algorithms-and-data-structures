@@ -4,6 +4,8 @@
 
 I keep the code I submit while practicing for technical interviews and learning competitive programming. I use Java for current problems and keep my earlier Python submissions alongside them. I plan to use C++ for competitive programming. My separate [course exercises](https://github.com/jg-abreu/daily-learning-log) live in my learning log.
 
+[View progress](#platforms-and-progress) · [Explore solutions](#solutions-to-explore)
+
 ## Platforms and progress
 
 I pick problems from the [NeetCode roadmap](https://neetcode.io/) and usually submit them on LeetCode. For LeetCode Premium problems that are available in the NeetCode editor, I solve and record them there. CSES, Codeforces and AtCoder have their own indexes for future submissions.
